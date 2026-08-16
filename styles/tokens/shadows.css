@@ -1,0 +1,37 @@
+/**
+ * Shadow system — soft, layered elevation
+ * Inspired by Apple depth + Linear subtlety
+ */
+
+:root {
+  --shadow-xs: 0 1px 2px oklch(0.145 0.014 264 / 4%);
+  --shadow-sm: 0 1px 3px oklch(0.145 0.014 264 / 6%),
+    0 1px 2px oklch(0.145 0.014 264 / 4%);
+  --shadow-md: 0 4px 8px oklch(0.145 0.014 264 / 6%),
+    0 2px 4px oklch(0.145 0.014 264 / 4%);
+  --shadow-lg: 0 12px 24px oklch(0.145 0.014 264 / 8%),
+    0 4px 8px oklch(0.145 0.014 264 / 4%);
+  --shadow-xl: 0 24px 48px oklch(0.145 0.014 264 / 10%),
+    0 8px 16px oklch(0.145 0.014 264 / 6%);
+  --shadow-2xl: 0 32px 64px oklch(0.145 0.014 264 / 12%),
+    0 12px 24px oklch(0.145 0.014 264 / 8%);
+  --shadow-inner: inset 0 1px 2px oklch(0.145 0.014 264 / 6%);
+  --shadow-glow: 0 0 0 1px oklch(0.52 0.22 264 / 20%),
+    0 4px 16px oklch(0.52 0.22 264 / 25%);
+  --shadow-glow-lg: 0 0 0 1px oklch(0.52 0.22 264 / 25%),
+    0 8px 32px oklch(0.52 0.22 264 / 30%);
+}
+
+.dark {
+  --shadow-xs: 0 1px 2px oklch(0 0 0 / 20%);
+  --shadow-sm: 0 1px 3px oklch(0 0 0 / 30%), 0 1px 2px oklch(0 0 0 / 20%);
+  --shadow-md: 0 4px 8px oklch(0 0 0 / 35%), 0 2px 4px oklch(0 0 0 / 25%);
+  --shadow-lg: 0 12px 24px oklch(0 0 0 / 40%), 0 4px 8px oklch(0 0 0 / 25%);
+  --shadow-xl: 0 24px 48px oklch(0 0 0 / 45%), 0 8px 16px oklch(0 0 0 / 30%);
+  --shadow-2xl: 0 32px 64px oklch(0 0 0 / 50%), 0 12px 24px oklch(0 0 0 / 35%);
+  --shadow-inner: inset 0 1px 2px oklch(0 0 0 / 30%);
+  --shadow-glow: 0 0 0 1px oklch(0.62 0.2 264 / 30%),
+    0 4px 16px oklch(0.62 0.2 264 / 20%);
+  --shadow-glow-lg: 0 0 0 1px oklch(0.62 0.2 264 / 35%),
+    0 8px 32px oklch(0.62 0.2 264 / 25%);
+}

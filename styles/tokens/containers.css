@@ -1,0 +1,18 @@
+/**
+ * Container width tokens
+ */
+
+:root {
+  --container-xs: 30rem; /* 480px */
+  --container-sm: 40rem; /* 640px */
+  --container-md: 48rem; /* 768px */
+  --container-lg: 64rem; /* 1024px */
+  --container-xl: 80rem; /* 1280px */
+  --container-2xl: 90rem; /* 1440px */
+
+  /* Semantic content widths */
+  --container-narrow: 45rem; /* 720px — prose / forms */
+  --container-default: 70rem; /* 1120px — main content */
+  --container-wide: 80rem; /* 1280px — full sections */
+  --container-full: 90rem; /* 1440px — max viewport */
+}
